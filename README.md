@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pefile للغة APL
 
 قراءة ملفات PE. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pefile`.
